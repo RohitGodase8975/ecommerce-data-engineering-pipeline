@@ -1,5 +1,19 @@
 # E-Commerce Data Engineering Pipeline
 
+**Status: Starter implementation / learning project**
+
+## Business objective
+Prepare illustrative e-commerce order, customer and product data for reliable sales reporting. The project explores ingestion, validation, transformation and analytical modeling.
+
+## Architecture and project scope
+The intended workflow is ingestion → data quality checks → transformation → warehouse → analytical models → reporting. Cloud services and orchestration require configuration and testing; this is not a verified production deployment.
+
+## Repository structure
+- `ecommerce_data_engineering_project.zip`: packaged starter project and sample materials. Extract locally and review the included files before configuring services.
+
+## Original project details
+
+
 ## Overview
 An end-to-end data engineering portfolio project demonstrating how raw e-commerce data can be ingested, cleaned, transformed and prepared for analytics.
 
